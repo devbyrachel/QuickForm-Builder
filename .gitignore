@@ -1,0 +1,13 @@
+# Python artifacts
+__pycache__/
+*.pyc
+.env
+# IDE settings
+.vscode/
+.idea/
+logs/
+AGENTS.md
+# Build outputs
+dist/
+build/
+staticfiles/
