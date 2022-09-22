@@ -1,0 +1,30 @@
+{
+  "audiences": [
+    "early-stage founders who hate meetings",
+    "educators trying to gamify learning",
+    "freelancers juggling borders and invoices",
+    "artists wanting transparent revenue splits",
+    "community managers scaling both offline and online"
+  ],
+  "industries": [
+    "web2 productivity tooling",
+    "web3 narrative-driven wallets",
+    "AI coaching for habit change",
+    "bot-assisted research assistants",
+    "science-backed personal experiments"
+  ],
+  "tech_styles": [
+    "a serverless API backed by SQLite",
+    "a rust-powered CLI with JSON exports",
+    "a Next.js landing page with live previews",
+    "an OpenAI-backed prompt chain",
+    "a mobile PWA with offline polling"
+  ],
+  "differentiators": [
+    "follows a zero-fluff weekly build log",
+    "pairs each idea with a companion Twitter thread",
+    "doubles as an automated idea journal",
+    "tracks novel token economics for fun",
+    "includes a simple contract test suite"
+  ]
+}
