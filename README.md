@@ -18,6 +18,9 @@ SoloSpark is a solo experiment in mimicking a genuine product journey. It random
 2. Run `python src/solo_spark.py --idea` to receive a fresh project prompt.
 3. Pick the pieces you like and pursue the sprint, committing little by little just like a real solo contributor.
 
+## CLI quick-start
+Use `scripts/run_idea.sh` to replay a two-idea burst that sounds like the kind of weekend synapse firing a solo founder would actually ship. The script keeps the prompts in `story` mode so the output feels like a build log, and can be rerun any time you need a fresh idea mix.
+
 ## Next steps
 - Expand into a lightweight web UI.
 - Add star ratings and persist idea sketches to Markdown files.
