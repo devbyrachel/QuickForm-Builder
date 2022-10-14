@@ -19,3 +19,8 @@ def test_format_output_modes():
     assert "Storytime" in format_output(idea, "story")
     assert "Plan outline" in format_output(idea, "plan")
     assert format_output(idea, "lean") == idea
+
+
+def test_format_output_handles_unknown_mode():
+    idea = "Blend web2 with care."
+    assert format_output(idea, "unknown") == idea
