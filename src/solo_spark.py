@@ -47,6 +47,13 @@ def format_output(idea: str, mode: str) -> str:
     return mode_map.get(mode, idea)
 
 
+def describe_components(components: Dict[str, list]) -> str:
+    """Return a little summary of the seed pools (used when verbose)."""
+    return " | ".join(
+        f"{key}:{len(value)}" for key, value in components.items()
+    )
+
+
 def parse_args():
     parser = argparse.ArgumentParser(description="Generate a solo project idea with SoloSpark.")
     parser.add_argument("--idea", action="store_true", help="Print a fresh idea")
@@ -70,6 +77,7 @@ def main():
         print(f"Idea {index + 1}: {output}\n")
         if args.verbose:
             print("Raw ingredients:")
+            print(describe_components(components))
             print(json.dumps(components, indent=2))
 
 
